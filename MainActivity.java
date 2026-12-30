@@ -10,7 +10,7 @@ import android.app.Activity;
 
 public class MainActivity extends Activity {
     // YAHAN APNA /exec WALA LINK DALEIN
-    private static final String URL = "https://script.google.com/macros/s/XXXXXXXX/exec";
+    private static final String URL = "https://script.google.com/macros/s/AKfycbya8MN_oV7ICnKBlO0WjPttdwv15iM9k_9f99Fc0VT2ebQeFCEG0gMn2P1w5JE6WSZ3VA/exec";
     private ValueCallback<Uri[]> fileCallback;
 
     @Override
